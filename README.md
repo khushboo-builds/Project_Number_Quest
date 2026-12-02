@@ -1,4 +1,4 @@
 # Project_Number_Quest
 Team members -
-KHUSHI (SECTION C),
-KHUSHBOO (SECTION C)
+KHUSHI (26CSU131),
+KHUSHBOO (26CSU225)
